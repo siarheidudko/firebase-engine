@@ -1,3 +1,8 @@
+# 1.7.23 / 2026-12-04
+
+### :tada: Enhancements
+- Updated dependencies: @sergdudko/objectstream, firebase-tools, globals, prettier
+
 # 1.7.22 / 2026-11-27
 
 ### :tada: Enhancements
