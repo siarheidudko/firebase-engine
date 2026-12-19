@@ -1,3 +1,8 @@
+# 1.7.25 / 2026-12-18
+
+### :tada: Enhancements
+- Updated dependencies: @sergdudko/objectstream, firebase-admin, firebase-tools, prettier, typescript-eslint
+
 # 1.7.24 / 2026-12-11
 
 ### :tada: Enhancements
