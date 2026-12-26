@@ -1,6 +1,6 @@
 {
   "name": "firebase-engine",
-  "version": "1.7.26",
+  "version": "1.7.27",
   "description": "Engine for Backup, Clean and Restore your Firebase Project data",
   "main": "./lib/index.js",
   "types": "./lib/index.d.ts",
@@ -71,5 +71,20 @@
     "typedoc": "^0.28.20",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.77.0"
+  },
+  "overrides": {
+    "archiver-utils": {
+      "glob": "^15.0.10"
+    },
+    "exegesis": {
+      "glob": "^15.0.10"
+    },
+    "nyc": {
+      "glob": "^15.0.10",
+      "minimatch": "^11.0.10"
+    },
+    "typedoc": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
