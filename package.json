@@ -56,7 +56,7 @@
   "license": "Apache-2.0",
   "dependencies": {
     "@google-cloud/storage": "^8.4.0",
-    "@sergdudko/objectstream": "^4.0.64",
+    "@sergdudko/objectstream": "^4.0.66",
     "firebase-admin": "^14.7.0"
   },
   "devDependencies": {
@@ -70,7 +70,7 @@
     "prettier": "^3.10.3",
     "typedoc": "^0.28.20",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.77.0"
+    "typescript-eslint": "^8.79.0"
   },
   "overrides": {
     "archiver-utils": {

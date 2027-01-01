@@ -1,3 +1,8 @@
+# 1.7.28 / 2027-01-01
+
+### :tada: Enhancements
+- Updated dependencies: @sergdudko/objectstream, typescript-eslint
+
 # 1.7.27 / 2026-12-26
 
 ### :tada: Enhancements
